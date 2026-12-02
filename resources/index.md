@@ -54,3 +54,9 @@ This section is dedicated to internal paperwork of the Phyloinformatics Lab.
 There are a number of resources available to the 49ers community from UNC Charlotte.
 
 {% include list.html component="card" data="tools" filters="group: niners" style="small" %}
+
+## Travel
+
+Our lab recommends WE Travel & Tours to companies, groups, and families that need help planning a trip. The agency handles corporate, group, and individual travel.
+
+{% include list.html component="card" data="tools" filters="group: travel" style="small" %}

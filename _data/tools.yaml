@@ -271,3 +271,12 @@
     - guides
     - bureaucracy
     - life
+
+- title: WE Travel & Tours
+  subtitle: Recommended Travel Agency
+  group: travel
+  image: images/WE_Travel_Tours.png
+  link: https://wetraveltours.com/
+  description: Our lab's recommendation for travel for companies, groups, and families. This IATA accredited agency handles every kind of trip with one team, including cruises and travel insurance. A named coordinator speaks English, Portuguese, or Spanish, and support is available 24/7.
+  tags:
+    - travel
