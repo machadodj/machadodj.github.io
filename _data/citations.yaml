@@ -32,22 +32,21 @@
   - health
   - fair
   _cache: 058a038daa75becbe4a67ea247c2572acb408753aa57ff6963b0168f327d8ffd
-- id: doi:10.64898/2026.06.14.732057
+- id: doi:10.1016/j.ympev.2026.108782
   title: Evidence for recombination in dengue virus genomes
   authors:
   - H. de Paula Oliveira
   - D. Jacob Machado
   - P. Prieto-Oliveira
   - "K. Oca\xF1a"
-  publisher: openRxiv
-  date: '2026-06-16'
-  link: https://doi.org/hb8gcc
+  publisher: Molecular Phylogenetics and Evolution
+  date: '2026-12-01'
+  link: https://doi.org/10.1016/j.ympev.2026.108782
   image: images/DENV.jpg
   tags:
   - phylogenetics
   - dengue
   - recombination
-  _cache: da68237ca1e9de2e42aac0ce9720286e55c112b65af3f38897928b4e3b791020
 - id: doi:10.64898/2026.03.05.709005
   title: 'HP2NET: Empowering Efficient Phylogenetic Network Analysis through High-Performance
     Computing'
