@@ -41,12 +41,13 @@
   - "K. Oca\xF1a"
   publisher: Molecular Phylogenetics and Evolution
   date: '2026-12-01'
-  link: https://doi.org/10.1016/j.ympev.2026.108782
+  link: https://doi.org/hcvpw5
   image: images/DENV.jpg
   tags:
   - phylogenetics
   - dengue
   - recombination
+  _cache: 7af34c85c782e3be90ea22f72e4f59b57a647233c776613d6403f65ba73448fb
 - id: doi:10.64898/2026.03.05.709005
   title: 'HP2NET: Empowering Efficient Phylogenetic Network Analysis through High-Performance
     Computing'
