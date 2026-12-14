@@ -1,5 +1,7 @@
 ---
 title: Dr. Omura Is Hooded and Heads to Stuttgart
+date: 2026-12-14
+permalink: /2026/12/16/DrOmuraStuttgart.html
 description: Giovanna Yumi Scorsim Omura was hooded at UNC Charlotte on December 12, 2026, and she will be a postdoctoral researcher at the State Museum of Natural History Stuttgart.
 image: images/20261212_Omura_Hooding.jpg
 tags:
