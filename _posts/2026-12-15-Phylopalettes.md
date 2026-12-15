@@ -31,7 +31,7 @@ A pretty palette is not enough if a reader cannot tell the colors apart. We test
 In Python:
 
 ```bash
-pip install "git+https://gitlab.com/phyloinformatics/phylopalettes.git#subdirectory=python/phylofrogs"
+pip install phylofrogs
 ```
 
 ```python
