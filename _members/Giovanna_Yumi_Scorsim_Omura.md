@@ -2,7 +2,7 @@
 name: Giovanna Yumi Scorsim Omura
 image: headshots/GiovannaOmura.jpg
 description: Ph.D. in Bioinformatics and Computational Biology
-role: phd
+role: alumni
 redirect_from:
   - /members/Giovanna_Yui_Scorsim_Omura.html
 aliases:
@@ -28,7 +28,7 @@ aliases:
 
 Hello!
 
-I am a malacologist, and I study land snails. I defended my Ph.D. dissertation in Bioinformatics and Computational Biology at UNC Charlotte on November 10, 2026. I hold degrees in Biology and Education, and a Master's in Zoology.
+I am a malacologist, and I study land snails. I defended my Ph.D. dissertation in Bioinformatics and Computational Biology at UNC Charlotte on November 10, 2026, and I was hooded on December 12, 2026. I hold degrees in Biology and Education, and a Master's in Zoology.
 
 My research covers terrestrial malacofauna worldwide, including taxonomy, phylogeny, and gastropod ecology. I work with natural history collections, museum genomics, Python programming, and modern evolutionary synthesis.
 
